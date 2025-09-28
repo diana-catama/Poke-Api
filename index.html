@@ -4,35 +4,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Buscador de Pokémon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="contenedor">
-      <h1>🔍 Buscador de Pokémon</h1>
 
-      <div class="buscador">
-        <input
-          type="text"
-          id="pokemonInput"
-          placeholder="Ej: pikachu o charmander"
-        />
-        <button id="buscarBtn">Buscar</button>
+    <h1>API de Pokemon</h1>
+    <div class="contenedor-info">
+      <p>Este sitio esta conectado a una API de pokemon. Aqui puedes realizar una busqueda de tus pokemones y agregarlos a favoritos</p>
+    </div>
+    <div class="pokedex-container">
+
+    <div class="pokedex">
+      <div class="pantalla">
+        <img id="imagenPokemon" src="https://www.freeiconspng.com/uploads/file-pokeball-png-0.png" alt="Pokémon" />
+        <h2 id="nombrePokemon">Busca un Pokémon</h2>
       </div>
 
-      <div id="tarjeta" class="tarjeta">
-        <h2 id="nombrePokemon"></h2>
-        <img id="imagenPokemon" alt="Imagen del Pokémon" />
-        <button id="favoritoBtn" class="btn-favorito">
-          Agregar a Favoritos
-        </button>
-      </div>
-
-      <div class="favoritos">
-        <h3>⭐ Tus Favoritos:</h3>
-        <ul id="listaFavoritos"></ul>
+      <div class="busqueda">
+        <input type="text" id="pokemonInput" placeholder="Nombre del pokemon">
+        <button id="buscarBtn">🔍 Buscar</button>
+        <button id="favoritoBtn">❤️ Favorito</button>
       </div>
     </div>
+    </div>
+        <h3>⭐ Favoritos</h3>
+    <div class="favoritos">
+        <div id="card-favoritos" class="card-favoritos"></div>
+      </div>
 
     <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   </body>
 </html>
